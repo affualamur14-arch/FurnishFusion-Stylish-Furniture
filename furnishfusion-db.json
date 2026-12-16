@@ -1,0 +1,1866 @@
+{
+  "users": [
+    {
+      "userId": "usr-51b06d53-1a7",
+      "fullName": "Afroz Banu Alamur",
+      "email": "banuafroz21977@gmail.com",
+      "phone": "9391619519",
+      "address": "XYZ",
+      "city": "X",
+      "state": "Y",
+      "postalCode": "789",
+      "createdAt": "2026-12-15T12:23:35.755Z",
+      "passwordHash": "0f5a91692d886adbe61bfc2992e7688f:0519c244234621156300f39150fac83d8b3d73e17fc1167a01f904748194134292162a10ff96d49dd28c772f01827d28cd33b871c13357ffd5d2c6768bdace20"
+    },
+    {
+      "userId": "usr-e114ed24-ffd",
+      "fullName": "Aarav Sharma",
+      "email": "verify_1797339333093@furnishfusion.in",
+      "phone": "9876543210",
+      "address": "",
+      "city": "",
+      "state": "",
+      "postalCode": "",
+      "createdAt": "2026-12-15T18:25:33.096+05:30",
+      "passwordHash": "4dca027ecba4bfe8c7ccbad69a9dfffa:3c2942419cf3645057cc1e61a0095275b1dddb22add88db41ac470bcb4d47f9b62079df7255f6f42001f32f195fc06529627cc4506d9cf02b6bedbe7cf5e3c52"
+    },
+    {
+      "userId": "usr-3f90c5d8-052",
+      "fullName": "Aarav Sharma",
+      "email": "verify_1797339343962@furnishfusion.in",
+      "phone": "9876543210",
+      "address": "",
+      "city": "",
+      "state": "",
+      "postalCode": "",
+      "createdAt": "2026-12-15T18:25:43.993+05:30",
+      "passwordHash": "d06089943c49615c5729a40322adfb3d:55bce35343946d08d8b7703b8f32cdf8123e2eecca9dc6786793656b8986ca0095341515dc2878d3ce54a57d42c4b88ccb008e2de1a2499a0df6fbd5eec09889"
+    },
+    {
+      "userId": "usr-2dbe33ea-9b4",
+      "fullName": "Aarav Sharma",
+      "email": "verify_1797339350902@furnishfusion.in",
+      "phone": "9876543210",
+      "address": "",
+      "city": "",
+      "state": "",
+      "postalCode": "",
+      "createdAt": "2026-12-15T18:25:50.939+05:30",
+      "passwordHash": "b434a8580ddf0e4197f394b559fac7cf:955b911e4f437b8cbee443b4a4606b812fdba57f42ff001eb985286edd5e430830f3ed659da41116ee405fc5767bdd036652cc276c0d9b73817e1a8adcfc590c"
+    },
+    {
+      "userId": "usr-8e352b16-1ed",
+      "fullName": "Aarav Sharma",
+      "email": "verify_1797339367305@furnishfusion.in",
+      "phone": "9876543210",
+      "address": "42 Marine Drive",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "postalCode": "400001",
+      "createdAt": "2026-12-15T18:26:07.340+05:30",
+      "passwordHash": "e0ab25a789034ab4eae4c988ed04737f:017ebf7d4e367de72b99c89a242023c9cccaf014523e29be36856eabf8553875a93895f8b7be53aa9c8932c8840f4268d2a4d5dd44c81f1d50d6535db3d5a6c2"
+    },
+    {
+      "userId": "usr-62ada092-067",
+      "fullName": "Kiran Rao",
+      "email": "buyer_1797349612343@example.com",
+      "phone": "9966795649",
+      "address": "Y.V. Street, Kadapa",
+      "city": "Kadapa",
+      "state": "Andhra Pradesh",
+      "postalCode": "516001",
+      "createdAt": "2026-12-15T21:16:52.366+05:30",
+      "passwordHash": "941c1d6f4942875c69bdc60167a66128:13b451731ddb50ddbed745baff270cc8dd219a26c18a368898644d82ed60bea40eda86a4862707da308160a5ed3c080472e7270e30af774828c29b3cc9b5938f"
+    },
+    {
+      "userId": "usr-adea6917-4be",
+      "fullName": "Test Customer",
+      "email": "sns.test.1797349997151@example.com",
+      "phone": "9966795649",
+      "address": "12 Y.V. Street",
+      "city": "Kadapa",
+      "state": "Andhra Pradesh",
+      "postalCode": "516001",
+      "createdAt": "2026-12-15T21:23:17.180+05:30",
+      "passwordHash": "516bcbbc3b69b4ffd65275773d869e8f:b609cf23257dbbb07f7ab95bbaa8807b351c5b5d3db44fdf69e702ce8d1a1d844f754dd48e7fafaf8169a13f6dff3a8f13ed8c259639f11cab41266f187d7080"
+    },
+    {
+      "userId": "usr-174bb3aa-2af",
+      "fullName": "Other User",
+      "email": "sns.other.1797349997151@example.com",
+      "phone": "9876543210",
+      "address": "",
+      "city": "",
+      "state": "",
+      "postalCode": "",
+      "createdAt": "2026-12-15T21:23:17.615+05:30",
+      "passwordHash": "678f9b5408f25ed610912decc95499de:ac9532e104ae11722932adcf3ce46f02be0cd235abdcda1c7a36a7b4d1b76bac161165600af5ab7de60206299cbc743956780c325de7d341038eb31fef901fc6"
+    }
+  ],
+  "products": [
+    {
+      "productId": "FF-101",
+      "sku": "FF-SOFA-101",
+      "name": "Oslo Solid White Oak & Boucle Sofa",
+      "category": "Sofas and Couches",
+      "showcaseGroup": "Living Room",
+      "description": "Architectural three-seater sofa crafted from kiln-dried white oak and upholstered in tactile Belgian boucle. Designed with deep high-resilience cushions for effortless everyday lounging.",
+      "priceInr": 68999,
+      "discountPercent": 15,
+      "imageUrl": "/src/assets/images/product_oak_sofa_1797336669296.jpg",
+      "colourImages": {
+        "Cream": "/src/assets/images/product_oak_sofa_1797336669296.jpg",
+        "Beige": "/src/assets/images/product_oak_sofa_1797336669296.jpg"
+      },
+      "svgVariant": "sofa",
+      "stock": 12,
+      "rating": 4.9,
+      "reviewCount": 42,
+      "featured": true,
+      "isNewArrival": false,
+      "dimensions": "220 cm W x 92 cm D x 78 cm H",
+      "material": "Kiln-dried White Oak, Belgian Boucle Fabric",
+      "weight": "64 kg",
+      "warranty": "5-Year Structural Frame Warranty",
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#F3EDE2",
+          "available": true,
+          "imageUrl": "/src/assets/images/product_oak_sofa_1797336669296.jpg"
+        },
+        {
+          "name": "Beige",
+          "hex": "#D8CCBA",
+          "available": true,
+          "imageUrl": "/src/assets/images/product_oak_sofa_1797336669296.jpg"
+        },
+        {
+          "name": "Brown",
+          "hex": "#7A5438",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#8A8782",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#262422",
+          "available": true
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "#24344D",
+          "available": true
+        },
+        {
+          "name": "Olive Green",
+          "hex": "#556347",
+          "available": true
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#6B2832",
+          "available": false
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 2,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "White-glove in-room installation and packaging removal included."
+      },
+      "reviews": [
+        {
+          "id": "rev-1",
+          "author": "claire.bennett",
+          "rating": 5,
+          "comment": "The white oak joinery is seamless and the boucle feels remarkably plush yet supportive.",
+          "date": "2026-11-12",
+          "verifiedPurchase": true
+        },
+        {
+          "id": "rev-2",
+          "author": "Rohan Mehta",
+          "rating": 5,
+          "comment": "Elevated our entire living room. White-glove delivery arrived right on schedule.",
+          "date": "2026-10-28",
+          "verifiedPurchase": true
+        }
+      ]
+    },
+    {
+      "productId": "FF-102",
+      "sku": "FF-SOFA-102",
+      "name": "Siena Modular Corner Sectional",
+      "category": "Sofas and Couches",
+      "showcaseGroup": "Living Room",
+      "description": "Expansive L-shaped modular sectional wrapped in stain-resistant Italian linen with concealed steel interlocking brackets and down-blend back pillows.",
+      "priceInr": 124999,
+      "discountPercent": 10,
+      "imageUrl": "/src/assets/images/hero_living_room_1797336669967.jpg",
+      "colourImages": {
+        "Beige": "/src/assets/images/hero_living_room_1797336669967.jpg",
+        "Cream": "/src/assets/images/hero_living_room_1797336669967.jpg"
+      },
+      "svgVariant": "sectional",
+      "stock": 8,
+      "rating": 4.8,
+      "reviewCount": 29,
+      "featured": true,
+      "isNewArrival": true,
+      "dimensions": "295 cm W x 195 cm D x 76 cm H",
+      "material": "FSC Beech Frame, Performance Linen",
+      "weight": "96 kg",
+      "warranty": "5-Year Structural Frame Warranty",
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "#DDD3C2",
+          "available": true,
+          "imageUrl": "/src/assets/images/hero_living_room_1797336669967.jpg"
+        },
+        {
+          "name": "Cream",
+          "hex": "#F2ECE1",
+          "available": true,
+          "imageUrl": "/src/assets/images/hero_living_room_1797336669967.jpg"
+        },
+        {
+          "name": "Grey",
+          "hex": "#7E7B76",
+          "available": true
+        },
+        {
+          "name": "Brown",
+          "hex": "#6E4B35",
+          "available": true
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "#25354B",
+          "available": true
+        },
+        {
+          "name": "Olive Green",
+          "hex": "#4E5D42",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#232220",
+          "available": true
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#692932",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 2,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "White-glove in-room installation and packaging removal included."
+      },
+      "reviews": [
+        {
+          "id": "rev-3",
+          "author": "Elena Rostova",
+          "rating": 5,
+          "comment": "Generous seat depth and the modular pieces lock solidly without shifting.",
+          "date": "2026-11-24",
+          "verifiedPurchase": true
+        }
+      ]
+    },
+    {
+      "productId": "FF-103",
+      "sku": "FF-DIN-103",
+      "name": "Aurelia Solid Walnut Oval Dining Table",
+      "category": "Dining Tables",
+      "showcaseGroup": "Dining Room",
+      "description": "Sculpted pedestal dining table milled from solid American black walnut with a hand-rubbed matte hardwax oil finish that highlights organic cathedral grain.",
+      "priceInr": 84500,
+      "discountPercent": 12,
+      "imageUrl": "/src/assets/images/product_walnut_dining_1797336670475.jpg",
+      "colourImages": {
+        "Walnut": "/src/assets/images/product_walnut_dining_1797336670475.jpg"
+      },
+      "svgVariant": "dining",
+      "stock": 7,
+      "rating": 4.9,
+      "reviewCount": 36,
+      "featured": true,
+      "isNewArrival": false,
+      "dimensions": "215 cm L x 105 cm W x 75 cm H",
+      "material": "Solid American Black Walnut, Matte Oil Finish",
+      "weight": "72 kg",
+      "warranty": "5-Year Joinery Warranty",
+      "colors": [
+        {
+          "name": "Walnut",
+          "hex": "#6E4C36",
+          "available": true,
+          "imageUrl": "/src/assets/images/product_walnut_dining_1797336670475.jpg"
+        },
+        {
+          "name": "Natural Oak",
+          "hex": "#C3A27B",
+          "available": true
+        },
+        {
+          "name": "Mahogany",
+          "hex": "#582F22",
+          "available": true
+        },
+        {
+          "name": "Light Brown",
+          "hex": "#A57B54",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#F3EFE8",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#23211F",
+          "available": false
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": [
+        {
+          "id": "rev-4",
+          "author": "Marcus Vance",
+          "rating": 5,
+          "comment": "Seats six comfortably with zero leg interference thanks to the central pedestal.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true
+        }
+      ]
+    },
+    {
+      "productId": "FF-104",
+      "sku": "FF-CHR-104",
+      "name": "Kanso Saddle Leather Lounge Chair",
+      "category": "Office Chairs",
+      "showcaseGroup": "Living Room",
+      "description": "Steam-bent European ashwood frame paired with vegetable-tanned full-grain saddle leather cushions. Balances sculptural lightness with ergonomic lumbar support.",
+      "priceInr": 34999,
+      "discountPercent": 0,
+      "imageUrl": "/src/assets/images/product_lounge_chair_1797336670657.jpg",
+      "colourImages": {
+        "Brown": "/src/assets/images/product_lounge_chair_1797336670657.jpg"
+      },
+      "svgVariant": "office-chair",
+      "stock": 19,
+      "rating": 4.9,
+      "reviewCount": 51,
+      "featured": true,
+      "isNewArrival": true,
+      "dimensions": "74 cm W x 84 cm D x 88 cm H",
+      "material": "Steam-bent Ashwood, Full-Grain Saddle Leather",
+      "weight": "19 kg",
+      "warranty": "3-Year Craftsmanship Warranty",
+      "colors": [
+        {
+          "name": "Brown",
+          "hex": "#9E5834",
+          "available": true,
+          "imageUrl": "/src/assets/images/product_lounge_chair_1797336670657.jpg"
+        },
+        {
+          "name": "Black",
+          "hex": "#262422",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#F2EDE4",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#7A7670",
+          "available": true
+        },
+        {
+          "name": "Blue",
+          "hex": "#2E4663",
+          "available": true
+        },
+        {
+          "name": "Red",
+          "hex": "#8A3333",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": [
+        {
+          "id": "rev-5",
+          "author": "Nadia Kapoor",
+          "rating": 5,
+          "comment": "The leather patina gets richer every month. My favorite reading spot in the house.",
+          "date": "2026-11-18",
+          "verifiedPurchase": true
+        }
+      ]
+    },
+    {
+      "productId": "FF-105",
+      "sku": "FF-BED-105",
+      "name": "Kyoto Low-Profile Teak Platform Bed",
+      "category": "Beds and Mattresses",
+      "showcaseGroup": "Bedroom",
+      "description": "Serene Japanese-inspired platform bed constructed from solid sustainably harvested teak with mortise-and-tenon joinery and breathable solid wood slats.",
+      "priceInr": 58900,
+      "discountPercent": 10,
+      "imageUrl": "/src/assets/images/product_platform_bed_1797336668768.jpg",
+      "colourImages": {
+        "Natural Wood": "/src/assets/images/product_platform_bed_1797336668768.jpg",
+        "Oak": "/src/assets/images/product_platform_bed_1797336668768.jpg"
+      },
+      "svgVariant": "bed",
+      "stock": 1,
+      "rating": 4.8,
+      "reviewCount": 38,
+      "featured": true,
+      "isNewArrival": false,
+      "dimensions": "Queen: 168 cm W x 214 cm L x 92 cm H",
+      "material": "Solid Plantation Teak, Natural Beeswax Finish",
+      "weight": "58 kg",
+      "warranty": "5-Year Structural Warranty",
+      "colors": [
+        {
+          "name": "Natural Wood",
+          "hex": "#9A6B43",
+          "available": true,
+          "imageUrl": "/src/assets/images/product_platform_bed_1797336668768.jpg"
+        },
+        {
+          "name": "Walnut Brown",
+          "hex": "#63412C",
+          "available": true
+        },
+        {
+          "name": "Oak",
+          "hex": "#C2A179",
+          "available": true,
+          "imageUrl": "/src/assets/images/product_platform_bed_1797336668768.jpg"
+        },
+        {
+          "name": "Dark Brown",
+          "hex": "#442D20",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#F3EFE8",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#7C7770",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#232120",
+          "available": false
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 2,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "White-glove in-room installation and packaging removal included."
+      },
+      "reviews": [
+        {
+          "id": "rev-6",
+          "author": "Daniel Park",
+          "rating": 5,
+          "comment": "Completely silent frame—zero squeaks and assembly took less than 25 minutes.",
+          "date": "2026-10-19",
+          "verifiedPurchase": true
+        }
+      ]
+    },
+    {
+      "productId": "FF-106",
+      "sku": "FF-CAB-106",
+      "name": "Verona Fluted Walnut Sideboard Credenza",
+      "category": "Cabinets",
+      "showcaseGroup": "Storage & Decor",
+      "description": "Mid-century fluted walnut credenza featuring soft-close European hinges, adjustable interior shelving, cable management cutouts, and solid brushed brass pulls.",
+      "priceInr": 49500,
+      "discountPercent": 14,
+      "imageUrl": "/src/assets/images/product_credenza_cabinet_1797336669237.jpg",
+      "colourImages": {
+        "Fluted Walnut": "/src/assets/images/product_credenza_cabinet_1797336669237.jpg"
+      },
+      "svgVariant": "cabinet",
+      "stock": 12,
+      "rating": 4.9,
+      "reviewCount": 33,
+      "featured": true,
+      "isNewArrival": true,
+      "dimensions": "180 cm W x 45 cm D x 76 cm H",
+      "material": "Fluted Walnut Veneer, Solid Walnut Base, Brass Hardware",
+      "weight": "54 kg",
+      "warranty": "3-Year Hardware & Finish Warranty",
+      "colors": [
+        {
+          "name": "Fluted Walnut",
+          "hex": "#66432D",
+          "available": true,
+          "imageUrl": "/src/assets/images/product_credenza_cabinet_1797336669237.jpg"
+        },
+        {
+          "name": "Natural Teak",
+          "hex": "#9D6F47",
+          "available": true
+        },
+        {
+          "name": "Ebonized Black",
+          "hex": "#282523",
+          "available": true
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#EAE2D6",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": [
+        {
+          "id": "rev-7",
+          "author": "Sophia Lindqvist",
+          "rating": 5,
+          "comment": "The fluting alignment across all four doors is impeccable. Holds our vinyl and dinnerware effortlessly.",
+          "date": "2026-11-29",
+          "verifiedPurchase": true
+        }
+      ]
+    },
+    {
+      "productId": "FF-107",
+      "sku": "FF-BED-107",
+      "name": "CloudRest Organic Latex Hybrid Mattress",
+      "category": "Beds and Mattresses",
+      "showcaseGroup": "Bedroom",
+      "description": "Dual-zone pocketed coil and GOLS-certified organic Talalay latex mattress wrapped in breathable unbleached cotton knit for cool, pressure-relieving sleep.",
+      "priceInr": 32999,
+      "discountPercent": 15,
+      "imageUrl": "/src/assets/images/product_platform_bed_1797336668768.jpg",
+      "colourImages": {
+        "White": "/src/assets/images/product_platform_bed_1797336668768.jpg",
+        "Cream": "/src/assets/images/product_platform_bed_1797336668768.jpg"
+      },
+      "svgVariant": "mattress",
+      "stock": 22,
+      "rating": 4.7,
+      "reviewCount": 64,
+      "featured": false,
+      "isNewArrival": false,
+      "dimensions": "Queen: 152 cm W x 203 cm L x 30 cm H",
+      "material": "Organic Talalay Latex, Tempered Steel Coils, Cotton Knit",
+      "weight": "44 kg",
+      "warranty": "10-Year Sleep Warranty",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#F6F3ED",
+          "available": true
+        },
+        {
+          "name": "Cream",
+          "hex": "#EBE3D5",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#9E9A94",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-108",
+      "sku": "FF-DIN-108",
+      "name": "Bistro Round Travertine Dining Table",
+      "category": "Dining Tables",
+      "showcaseGroup": "Dining Room",
+      "description": "Compact 4-person round dining table topped with honed Italian beige travertine sealed against spills, resting on a fluted solid oak column base.",
+      "priceInr": 46500,
+      "discountPercent": 0,
+      "imageUrl": "/src/assets/images/product_walnut_dining_1797336670475.jpg",
+      "colourImages": {
+        "Walnut": "/src/assets/images/product_walnut_dining_1797336670475.jpg",
+        "Natural Oak": "/src/assets/images/product_walnut_dining_1797336670475.jpg"
+      },
+      "svgVariant": "bistro",
+      "stock": 7,
+      "rating": 4.8,
+      "reviewCount": 19,
+      "featured": false,
+      "isNewArrival": true,
+      "dimensions": "120 cm Diameter x 75 cm H",
+      "material": "Honed Italian Travertine, Solid White Oak",
+      "weight": "68 kg",
+      "warranty": "3-Year Material Warranty",
+      "colors": [
+        {
+          "name": "Natural Oak",
+          "hex": "#C7A983",
+          "available": true
+        },
+        {
+          "name": "Walnut",
+          "hex": "#6E4C36",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#EFECE6",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#282624",
+          "available": true
+        },
+        {
+          "name": "Light Brown",
+          "hex": "#AD8662",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-109",
+      "sku": "FF-OFC-109",
+      "name": "ErgoWeave Studio Task Chair",
+      "category": "Office Chairs",
+      "showcaseGroup": "Office Furniture",
+      "description": "Engineered ergonomic studio chair with synchronized tilt tension, breathable wool-blend woven backrest, 4D anodized aluminum armrests, and quiet hardwood casters.",
+      "priceInr": 18499,
+      "discountPercent": 10,
+      "imageUrl": "/src/assets/images/product_task_chair_1797348431769.jpg",
+      "colourImages": {
+        "Black": "/src/assets/images/product_task_chair_1797348431769.jpg",
+        "Grey": "/src/assets/images/product_task_chair_1797348431769.jpg"
+      },
+      "svgVariant": "task-chair",
+      "stock": 27,
+      "rating": 4.7,
+      "reviewCount": 45,
+      "featured": false,
+      "isNewArrival": false,
+      "dimensions": "66 cm W x 64 cm D x 98–110 cm H",
+      "material": "Cast Aluminum, Wool-Polyester Mesh, Molded Foam",
+      "weight": "16 kg",
+      "warranty": "5-Year Mechanical Warranty",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#242321",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#7A7671",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#EFEBE4",
+          "available": true
+        },
+        {
+          "name": "Blue",
+          "hex": "#2D4866",
+          "available": true
+        },
+        {
+          "name": "Brown",
+          "hex": "#785038",
+          "available": true
+        },
+        {
+          "name": "Red",
+          "hex": "#8F3434",
+          "available": false
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": false,
+        "careNote": "Protective foam-lined carton courier delivery."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-110",
+      "sku": "FF-WRD-110",
+      "name": "Nordic Double Louvered Oak Wardrobe",
+      "category": "Wardrobes",
+      "showcaseGroup": "Bedroom",
+      "description": "Full-height two-door wardrobe crafted in solid European oak with linen-lined soft-close drawers, brass hanging rail, and ventilated slatted door panels.",
+      "priceInr": 79999,
+      "discountPercent": 8,
+      "imageUrl": "/src/assets/images/product_oak_wardrobe_1797348432404.jpg",
+      "colourImages": {
+        "Natural Wood": "/src/assets/images/product_oak_wardrobe_1797348432404.jpg",
+        "Cream": "/src/assets/images/product_oak_wardrobe_1797348432404.jpg"
+      },
+      "svgVariant": "wardrobe",
+      "stock": 6,
+      "rating": 4.8,
+      "reviewCount": 17,
+      "featured": false,
+      "isNewArrival": false,
+      "dimensions": "120 cm W x 60 cm D x 205 cm H",
+      "material": "Solid European Oak, Brushed Brass Rail",
+      "weight": "92 kg",
+      "warranty": "5-Year Structural Warranty",
+      "colors": [
+        {
+          "name": "Natural Wood",
+          "hex": "#C4A682",
+          "available": true
+        },
+        {
+          "name": "Walnut",
+          "hex": "#63432E",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#F3EFE8",
+          "available": true
+        },
+        {
+          "name": "Cream",
+          "hex": "#E8DFD1",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#7E7A74",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#262422",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 2,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "White-glove in-room installation and packaging removal included."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-111",
+      "sku": "FF-WRD-111",
+      "name": "Atelier Sliding Linen Closet Armoire",
+      "category": "Wardrobes",
+      "showcaseGroup": "Storage & Decor",
+      "description": "Space-saving sliding door armoire featuring woven Belgian linen door inlays framed in warm ashwood, complete with modular shelving and tie/belt organizer.",
+      "priceInr": 72500,
+      "discountPercent": 0,
+      "imageUrl": "/src/assets/images/product_oak_wardrobe_1797348432404.jpg",
+      "colourImages": {
+        "Cream": "/src/assets/images/product_oak_wardrobe_1797348432404.jpg",
+        "Natural Wood": "/src/assets/images/product_oak_wardrobe_1797348432404.jpg"
+      },
+      "svgVariant": "wardrobe",
+      "stock": 5,
+      "rating": 4.6,
+      "reviewCount": 14,
+      "featured": false,
+      "isNewArrival": true,
+      "dimensions": "150 cm W x 62 cm D x 210 cm H",
+      "material": "Solid Ashwood, Woven Belgian Linen Panels",
+      "weight": "98 kg",
+      "warranty": "5-Year Structural Warranty",
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#EAE2D4",
+          "available": true
+        },
+        {
+          "name": "Natural Wood",
+          "hex": "#BFA17C",
+          "available": true
+        },
+        {
+          "name": "Walnut",
+          "hex": "#654430",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#F5F2EC",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#847F79",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#282624",
+          "available": false
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 2,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "White-glove in-room installation and packaging removal included."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-112",
+      "sku": "FF-COF-112",
+      "name": "Pebble Sculpted Walnut Coffee Table",
+      "category": "Coffee Tables",
+      "showcaseGroup": "Living Room",
+      "description": "Organic free-form coffee table carved with softly chamfered edges and interlocking architectural slab legs in solid walnut.",
+      "priceInr": 24999,
+      "discountPercent": 10,
+      "imageUrl": "/src/assets/images/product_coffee_table_1797348431625.jpg",
+      "colourImages": {
+        "Walnut": "/src/assets/images/product_coffee_table_1797348431625.jpg",
+        "Dark Brown": "/src/assets/images/product_coffee_table_1797348431625.jpg"
+      },
+      "svgVariant": "coffee-table",
+      "stock": 16,
+      "rating": 4.9,
+      "reviewCount": 41,
+      "featured": false,
+      "isNewArrival": true,
+      "dimensions": "132 cm L x 78 cm W x 36 cm H",
+      "material": "Solid American Walnut",
+      "weight": "28 kg",
+      "warranty": "3-Year Craftsmanship Warranty",
+      "colors": [
+        {
+          "name": "Walnut",
+          "hex": "#6C4932",
+          "available": true
+        },
+        {
+          "name": "Natural Oak",
+          "hex": "#C7A882",
+          "available": true
+        },
+        {
+          "name": "Dark Brown",
+          "hex": "#452E22",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#252321",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-113",
+      "sku": "FF-COF-113",
+      "name": "Plinth Travertine & Oak Nesting Tables",
+      "category": "Coffee Tables",
+      "showcaseGroup": "Living Room",
+      "description": "Pair of nesting coffee and side tables pairing matte honed travertine tops with precision-turned solid oak cylinder legs.",
+      "priceInr": 19500,
+      "discountPercent": 0,
+      "imageUrl": "/src/assets/images/product_coffee_table_1797348431625.jpg",
+      "colourImages": {
+        "Cream Travertine": "/src/assets/images/product_coffee_table_1797348431625.jpg",
+        "Smoked Oak": "/src/assets/images/product_coffee_table_1797348431625.jpg"
+      },
+      "svgVariant": "coffee-table",
+      "stock": 21,
+      "rating": 4.7,
+      "reviewCount": 23,
+      "featured": false,
+      "isNewArrival": false,
+      "dimensions": "Large: 90 cm Dia x 38 cm H / Small: 55 cm Dia x 44 cm H",
+      "material": "Honed Travertine, Solid Oak",
+      "weight": "31 kg",
+      "warranty": "3-Year Craftsmanship Warranty",
+      "colors": [
+        {
+          "name": "Cream Travertine",
+          "hex": "#E3DACB",
+          "available": true
+        },
+        {
+          "name": "Warm Beige",
+          "hex": "#D0C3AE",
+          "available": true
+        },
+        {
+          "name": "Smoked Oak",
+          "hex": "#5D4433",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-114",
+      "sku": "FF-BKS-114",
+      "name": "Archivist 5-Tier Open Oak Bookshelf",
+      "category": "Bookshelves",
+      "showcaseGroup": "Office Furniture",
+      "description": "Architectural open-frame shelving unit with solid white oak shelves, concealed wall-anchor hardware, and powder-coated bronze steel uprights.",
+      "priceInr": 29999,
+      "discountPercent": 12,
+      "imageUrl": "/src/assets/images/product_oak_bookshelf_1797348432449.jpg",
+      "colourImages": {
+        "Natural Oak": "/src/assets/images/product_oak_bookshelf_1797348432449.jpg"
+      },
+      "svgVariant": "bookshelf",
+      "stock": 13,
+      "rating": 4.8,
+      "reviewCount": 28,
+      "featured": false,
+      "isNewArrival": false,
+      "dimensions": "110 cm W x 36 cm D x 188 cm H",
+      "material": "Solid White Oak, Powder-Coated Bronze Steel",
+      "weight": "42 kg",
+      "warranty": "5-Year Structural Warranty",
+      "colors": [
+        {
+          "name": "Natural Oak",
+          "hex": "#B99872",
+          "available": true
+        },
+        {
+          "name": "Walnut",
+          "hex": "#63432E",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#2B2826",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#F1EDE6",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-115",
+      "sku": "FF-BKS-115",
+      "name": "Gallery Low Credenza Bookcase",
+      "category": "Bookshelves",
+      "showcaseGroup": "Storage & Decor",
+      "description": "Three-bay horizontal library shelf engineered to hold oversized art monographs and vinyl records beneath window sills or behind floating sofas.",
+      "priceInr": 22999,
+      "discountPercent": 0,
+      "imageUrl": "/src/assets/images/product_oak_bookshelf_1797348432449.jpg",
+      "colourImages": {
+        "Natural Wood": "/src/assets/images/product_oak_bookshelf_1797348432449.jpg"
+      },
+      "svgVariant": "bookshelf",
+      "stock": 11,
+      "rating": 4.6,
+      "reviewCount": 16,
+      "featured": false,
+      "isNewArrival": true,
+      "dimensions": "165 cm W x 38 cm D x 84 cm H",
+      "material": "Solid Ashwood, Satin Lacquer",
+      "weight": "38 kg",
+      "warranty": "3-Year Structural Warranty",
+      "colors": [
+        {
+          "name": "Natural Wood",
+          "hex": "#D1C0A8",
+          "available": true
+        },
+        {
+          "name": "Walnut",
+          "hex": "#684732",
+          "available": true
+        },
+        {
+          "name": "White",
+          "hex": "#F4F0E8",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#88837C",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-116",
+      "sku": "FF-CAB-116",
+      "name": "Loom Rattan & Oak Accent Cabinet",
+      "category": "Cabinets",
+      "showcaseGroup": "Storage & Decor",
+      "description": "Entryway or dining accent cabinet featuring hand-woven natural cane door panels, solid oak frame, and antique brass knob hardware.",
+      "priceInr": 31500,
+      "discountPercent": 10,
+      "imageUrl": "/src/assets/images/product_credenza_cabinet_1797336669237.jpg",
+      "colourImages": {
+        "Natural Oak": "/src/assets/images/product_credenza_cabinet_1797336669237.jpg",
+        "Walnut Brown": "/src/assets/images/product_credenza_cabinet_1797336669237.jpg"
+      },
+      "svgVariant": "cabinet",
+      "stock": 13,
+      "rating": 4.8,
+      "reviewCount": 31,
+      "featured": false,
+      "isNewArrival": false,
+      "dimensions": "96 cm W x 42 cm D x 108 cm H",
+      "material": "Solid Oak, Natural Woven Cane, Brass",
+      "weight": "34 kg",
+      "warranty": "3-Year Craftsmanship Warranty",
+      "colors": [
+        {
+          "name": "Natural Oak",
+          "hex": "#C7AC87",
+          "available": true
+        },
+        {
+          "name": "Walnut Brown",
+          "hex": "#6A4933",
+          "available": true
+        },
+        {
+          "name": "Black",
+          "hex": "#282624",
+          "available": true
+        },
+        {
+          "name": "Cream",
+          "hex": "#ECE4D6",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-117",
+      "sku": "FF-OUT-117",
+      "name": "Solstice Teak & Rope Outdoor Lounge Set",
+      "category": "Outdoor Furniture",
+      "showcaseGroup": "Outdoor Furniture",
+      "description": "Weather-resistant Grade-A teak patio lounge chair and side table woven with marine-grade polypropylene cord and quick-dry cream cushions.",
+      "priceInr": 54999,
+      "discountPercent": 15,
+      "imageUrl": "/src/assets/images/product_outdoor_lounge_1797348434781.jpg",
+      "colourImages": {
+        "Beige": "/src/assets/images/product_outdoor_lounge_1797348434781.jpg",
+        "Cream": "/src/assets/images/product_outdoor_lounge_1797348434781.jpg"
+      },
+      "svgVariant": "outdoor",
+      "stock": 10,
+      "rating": 4.9,
+      "reviewCount": 22,
+      "featured": false,
+      "isNewArrival": true,
+      "dimensions": "Chair: 80 cm W x 82 cm D x 74 cm H",
+      "material": "Grade-A Teak, Marine Rope, Weatherproof Canvas",
+      "weight": "29 kg",
+      "warranty": "5-Year All-Weather Warranty",
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "#D6C6AE",
+          "available": true
+        },
+        {
+          "name": "Cream",
+          "hex": "#F1EAE0",
+          "available": true
+        },
+        {
+          "name": "Olive Green",
+          "hex": "#546246",
+          "available": true
+        },
+        {
+          "name": "Grey",
+          "hex": "#7A7874",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": true,
+        "careNote": "Scheduled room-of-choice delivery with complimentary assembly."
+      },
+      "reviews": []
+    },
+    {
+      "productId": "FF-118",
+      "sku": "FF-DEC-118",
+      "name": "Alabaster Dome Table Lamp & Travertine Tray",
+      "category": "Home Decor",
+      "showcaseGroup": "Storage & Decor",
+      "description": "Warm ambient lighting pairing a hand-turned Spanish alabaster shade with a brushed brass stem and matching sculpted travertine catchall tray.",
+      "priceInr": 7999,
+      "discountPercent": 0,
+      "imageUrl": "/src/assets/images/product_alabaster_lamp_1797348434556.jpg",
+      "colourImages": {
+        "Cream Alabaster": "/src/assets/images/product_alabaster_lamp_1797348434556.jpg",
+        "Warm Beige": "/src/assets/images/product_alabaster_lamp_1797348434556.jpg"
+      },
+      "svgVariant": "decor",
+      "stock": 33,
+      "rating": 4.9,
+      "reviewCount": 48,
+      "featured": false,
+      "isNewArrival": true,
+      "dimensions": "Lamp: 28 cm Dia x 41 cm H",
+      "material": "Spanish Alabaster Stone, Brushed Brass, Travertine",
+      "weight": "5.2 kg",
+      "warranty": "2-Year Electrical & Material Warranty",
+      "colors": [
+        {
+          "name": "Cream Alabaster",
+          "hex": "#EBE3D5",
+          "available": true
+        },
+        {
+          "name": "Warm Beige",
+          "hex": "#D6C7B2",
+          "available": true
+        },
+        {
+          "name": "Charcoal Stone",
+          "hex": "#3A3835",
+          "available": true
+        }
+      ],
+      "deliveryInformation": {
+        "dispatchDays": 1,
+        "standardDaysMin": 5,
+        "standardDaysMax": 7,
+        "expressDaysMin": 2,
+        "expressDaysMax": 3,
+        "assemblyIncluded": false,
+        "careNote": "Protective foam-lined carton courier delivery."
+      },
+      "reviews": []
+    }
+  ],
+  "carts": {
+    "usr-51b06d53-1a7": [
+      {
+        "productId": "FF-101",
+        "quantity": 3,
+        "selectedColor": "Oatmeal Boucle"
+      }
+    ],
+    "usr-3f90c5d8-052": [
+      {
+        "productId": "FF-102",
+        "quantity": 1,
+        "selectedColor": "Beige"
+      }
+    ],
+    "usr-2dbe33ea-9b4": [
+      {
+        "productId": "FF-102",
+        "quantity": 1,
+        "selectedColor": "Beige"
+      }
+    ],
+    "usr-8e352b16-1ed": [
+      {
+        "productId": "FF-102",
+        "quantity": 1,
+        "selectedColor": "Beige"
+      }
+    ]
+  },
+  "orders": [
+    {
+      "orderId": "FF-ORD-MXOVS5PC-88D5",
+      "userId": "usr-adea6917-4be",
+      "items": [
+        {
+          "productId": "FF-101",
+          "sku": "FF-SOFA-101",
+          "name": "Oslo Solid White Oak & Boucle Sofa",
+          "category": "Sofas and Couches",
+          "selectedColor": "Cream",
+          "quantity": 1,
+          "originalUnitPriceInr": 68999,
+          "unitPriceInr": 58649,
+          "lineTotalInr": 58649,
+          "imageUrl": "/src/assets/images/product_oak_sofa_1797336669296.jpg",
+          "svgVariant": "sofa"
+        }
+      ],
+      "originalSubtotalInr": 68999,
+      "discountInr": 10350,
+      "subtotalInr": 58649,
+      "deliveryChargesInr": 0,
+      "taxesInr": 10557,
+      "finalAmountInr": 69206,
+      "deliveryAddress": {
+        "fullName": "Test Customer",
+        "email": "sns.test.1797349997151@example.com",
+        "phone": "9966795649",
+        "address": "12 Y.V. Street",
+        "city": "Kadapa",
+        "state": "Andhra Pradesh",
+        "postalCode": "516001"
+      },
+      "deliveryPincode": "516001",
+      "deliveryMethod": "standard",
+      "estimatedDeliveryStart": "2026-12-21",
+      "estimatedDeliveryEnd": "2026-12-23",
+      "estimatedDeliveryRange": "21 December 2026 – 23 December 2026",
+      "paymentMethod": "cod",
+      "paymentStatus": "Paid",
+      "paymentReference": "COD-EC139998",
+      "orderStatus": "Delivered",
+      "orderDate": "2026-12-15T21:23:17.281+05:30",
+      "notificationDispatched": false,
+      "notificationChannel": "Amazon SNS (Preview)",
+      "trackingNumber": "FF-TRK-C731AA",
+      "trackingTimeline": [
+        {
+          "status": "Confirmed",
+          "label": "Order Confirmed",
+          "description": "Order verified and confirmed at FurnishFusion Kadapa Studio.",
+          "location": "Y.V. Street, Kadapa 516001",
+          "completed": true,
+          "timestamp": "2026-12-15T21:23:17.281+05:30"
+        },
+        {
+          "status": "Processing",
+          "label": "Quality Inspection & Packing",
+          "description": "Timber joinery inspection, finish buffing, and protective crating.",
+          "location": "Kadapa Craftsmanship Hub",
+          "completed": true,
+          "timestamp": "2026-12-15T21:23:17.296+05:30"
+        },
+        {
+          "status": "Shipped",
+          "label": "In Transit via White-Glove Carrier",
+          "description": "Dispatched towards destination PIN 516001.",
+          "location": "Transit Hub → Kadapa",
+          "completed": true,
+          "timestamp": "2026-12-15T21:23:17.301+05:30"
+        },
+        {
+          "status": "Out for Delivery",
+          "label": "Out for Delivery (OTP Required)",
+          "description": "White-glove crew en route. 6-digit Delivery OTP sent via Amazon SNS.",
+          "location": "Kadapa (516001)",
+          "completed": true,
+          "timestamp": "2026-12-15T21:23:17.309+05:30"
+        },
+        {
+          "status": "Delivered",
+          "label": "Delivered & OTP Verified",
+          "description": "Furniture delivered, placed in room, and verified with Delivery OTP.",
+          "location": "Kadapa (516001)",
+          "completed": true,
+          "timestamp": "2026-12-15T21:23:17.604+05:30"
+        }
+      ],
+      "snsNotifications": [
+        {
+          "id": "sns-1cd5286c",
+          "eventType": "DELIVERED",
+          "channel": "Amazon SNS (Preview)",
+          "topicPublished": false,
+          "smsPublished": false,
+          "recipientPhone": "+919966795649",
+          "previewMessage": "FurnishFusion: Order FF-ORD-MXOVS5PC-88D5 has been delivered and OTP-verified! Thank you for choosing FurnishFusion (Y.V. Street, Kadapa 516001).",
+          "timestamp": "2026-12-15T21:23:17.605+05:30"
+        },
+        {
+          "id": "sns-31b69733",
+          "eventType": "OUT_FOR_DELIVERY_OTP",
+          "channel": "Amazon SNS (Preview)",
+          "topicPublished": false,
+          "smsPublished": false,
+          "recipientPhone": "+919966795649",
+          "previewMessage": "FurnishFusion: Order FF-ORD-MXOVS5PC-88D5 is Out for Delivery to PIN 516001. Delivery OTP sent to +919966795649.",
+          "timestamp": "2026-12-15T21:23:17.474+05:30"
+        },
+        {
+          "id": "sns-3088617c",
+          "eventType": "OUT_FOR_DELIVERY_OTP",
+          "channel": "Amazon SNS (Preview)",
+          "topicPublished": false,
+          "smsPublished": false,
+          "recipientPhone": "+919966795649",
+          "previewMessage": "FurnishFusion: Order FF-ORD-MXOVS5PC-88D5 is Out for Delivery to PIN 516001. Delivery OTP sent to +919966795649.",
+          "timestamp": "2026-12-15T21:23:17.409+05:30"
+        },
+        {
+          "id": "sns-2f4a526b",
+          "eventType": "SHIPPED",
+          "channel": "Amazon SNS (Preview)",
+          "topicPublished": false,
+          "smsPublished": false,
+          "recipientPhone": "+919966795649",
+          "previewMessage": "FurnishFusion: Order FF-ORD-MXOVS5PC-88D5 shipped via White-Glove Carrier (Tracking FF-TRK-C731AA). Expected delivery: 21 December 2026 – 23 December 2026.",
+          "timestamp": "2026-12-15T21:23:17.302+05:30"
+        },
+        {
+          "id": "sns-d1801e58",
+          "eventType": "PROCESSING",
+          "channel": "Amazon SNS (Preview)",
+          "topicPublished": false,
+          "smsPublished": false,
+          "recipientPhone": "+919966795649",
+          "previewMessage": "FurnishFusion: Your order FF-ORD-MXOVS5PC-88D5 has passed craftsmanship inspection and is being prepared for dispatch from Kadapa Studio.",
+          "timestamp": "2026-12-15T21:23:17.296+05:30"
+        },
+        {
+          "id": "sns-20556ae6",
+          "eventType": "ORDER_PLACED",
+          "channel": "Amazon SNS (Preview)",
+          "topicPublished": false,
+          "smsPublished": false,
+          "recipientPhone": "+919966795649",
+          "previewMessage": "FurnishFusion: Order FF-ORD-MXOVS5PC-88D5 confirmed for ₹69,206. Track: FF-TRK-C731AA. Expected delivery: 21 December 2026 – 23 December 2026 (PIN 516001).",
+          "timestamp": "2026-12-15T21:23:17.282+05:30"
+        }
+      ],
+      "deliveryOtpRequired": false,
+      "deliveryOtpVerified": true,
+      "emailDispatch": {
+        "configured": false,
+        "customerSent": false,
+        "ownerSent": false,
+        "customerEmail": "sns.test.1797349997151@example.com",
+        "ownerEmail": "tippuabdulrehman84@gmail.com",
+        "channel": "SMTP Not Configured (Add SMTP_USER & SMTP_PASS in Secrets)"
+      },
+      "deliveryOtpSentAt": "2026-12-15T21:23:17.473+05:30",
+      "deliveredAt": "2026-12-15T21:23:17.604+05:30"
+    },
+    {
+      "orderId": "FF-ORD-MXOVJWS5-761E",
+      "userId": "usr-62ada092-067",
+      "items": [
+        {
+          "productId": "FF-118",
+          "sku": "FF-DEC-118",
+          "name": "Alabaster Dome Table Lamp & Travertine Tray",
+          "category": "Home Decor",
+          "selectedColor": "Cream Alabaster",
+          "quantity": 1,
+          "originalUnitPriceInr": 7999,
+          "unitPriceInr": 7999,
+          "lineTotalInr": 7999,
+          "imageUrl": "/src/assets/images/product_alabaster_lamp_1797348434556.jpg",
+          "svgVariant": "decor"
+        }
+      ],
+      "originalSubtotalInr": 7999,
+      "discountInr": 0,
+      "subtotalInr": 7999,
+      "deliveryChargesInr": 1499,
+      "taxesInr": 1440,
+      "finalAmountInr": 10938,
+      "deliveryAddress": {
+        "fullName": "Kiran Rao",
+        "email": "buyer_1797349612343@example.com",
+        "phone": "9966795649",
+        "address": "Y.V. Street, Kadapa",
+        "city": "Kadapa",
+        "state": "Andhra Pradesh",
+        "postalCode": "516001"
+      },
+      "deliveryPincode": "516001",
+      "deliveryMethod": "express",
+      "estimatedDeliveryStart": "2026-12-17",
+      "estimatedDeliveryEnd": "2026-12-18",
+      "estimatedDeliveryRange": "17 December 2026 – 18 December 2026",
+      "paymentMethod": "upi",
+      "paymentStatus": "Paid",
+      "paymentReference": "UPI-48A4914E",
+      "orderStatus": "Confirmed",
+      "orderDate": "2026-12-15T21:16:52.469+05:30",
+      "notificationDispatched": false,
+      "notificationChannel": "SMTP Not Configured (Add SMTP_USER & SMTP_PASS in Secrets)",
+      "emailDispatch": {
+        "configured": false,
+        "customerSent": false,
+        "ownerSent": false,
+        "customerEmail": "buyer_1797349612343@example.com",
+        "ownerEmail": "tippuabdulrehman84@gmail.com",
+        "channel": "SMTP Not Configured (Add SMTP_USER & SMTP_PASS in Secrets)"
+      },
+      "trackingNumber": "FF-TRK-5-761E",
+      "trackingTimeline": [
+        {
+          "status": "Confirmed",
+          "label": "Order Confirmed",
+          "description": "Order verified and confirmed at FurnishFusion Kadapa Studio.",
+          "location": "Y.V. Street, Kadapa 516001",
+          "completed": true,
+          "timestamp": "2026-12-15T21:16:52.469+05:30"
+        },
+        {
+          "status": "Processing",
+          "label": "Quality Inspection & Packing",
+          "description": "Timber joinery inspection, finish buffing, and protective crating.",
+          "location": "Kadapa Craftsmanship Hub",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Shipped",
+          "label": "In Transit via White-Glove Carrier",
+          "description": "Dispatched towards destination PIN 516001.",
+          "location": "Transit Hub → Kadapa",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Out for Delivery",
+          "label": "Out for Delivery (OTP Required)",
+          "description": "White-glove crew en route. 6-digit Delivery OTP sent via Amazon SNS.",
+          "location": "Kadapa (516001)",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Delivered",
+          "label": "Delivered & OTP Verified",
+          "description": "Furniture delivered, placed in room, and verified with Delivery OTP.",
+          "location": "Kadapa (516001)",
+          "completed": false,
+          "timestamp": ""
+        }
+      ],
+      "snsNotifications": []
+    },
+    {
+      "orderId": "FF-ORD-MXOPGBNH-D2AA",
+      "userId": "usr-8e352b16-1ed",
+      "items": [
+        {
+          "productId": "FF-101",
+          "sku": "FF-SOFA-101",
+          "name": "Oslo Solid White Oak & Boucle Sofa",
+          "category": "Sofas and Couches",
+          "selectedColor": "Olive Green",
+          "quantity": 1,
+          "originalUnitPriceInr": 68999,
+          "unitPriceInr": 58649,
+          "lineTotalInr": 58649,
+          "imageUrl": "/src/assets/images/product_oak_sofa_1797336669296.jpg",
+          "svgVariant": "sofa"
+        }
+      ],
+      "originalSubtotalInr": 68999,
+      "discountInr": 10350,
+      "subtotalInr": 58649,
+      "deliveryChargesInr": 499,
+      "taxesInr": 10557,
+      "finalAmountInr": 69705,
+      "deliveryAddress": {
+        "fullName": "Aarav Sharma",
+        "email": "verify_1797339367305@furnishfusion.in",
+        "phone": "9876543210",
+        "address": "42 Marine Drive",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "postalCode": "400001"
+      },
+      "deliveryPincode": "400001",
+      "deliveryMethod": "express",
+      "estimatedDeliveryStart": "2026-12-17",
+      "estimatedDeliveryEnd": "2026-12-18",
+      "estimatedDeliveryRange": "17 December 2026 – 18 December 2026",
+      "paymentMethod": "upi",
+      "paymentStatus": "Paid",
+      "paymentReference": "UPI-F545C35A",
+      "orderStatus": "Confirmed",
+      "orderDate": "2026-12-15T18:26:07.421+05:30",
+      "notificationDispatched": true,
+      "notificationChannel": "Order Confirmation Receipt Logged",
+      "trackingNumber": "FF-TRK-H-D2AA",
+      "trackingTimeline": [
+        {
+          "status": "Confirmed",
+          "label": "Order Confirmed",
+          "description": "Order verified and confirmed at FurnishFusion Kadapa Studio.",
+          "location": "Y.V. Street, Kadapa 516001",
+          "completed": true,
+          "timestamp": "2026-12-15T18:26:07.421+05:30"
+        },
+        {
+          "status": "Processing",
+          "label": "Quality Inspection & Packing",
+          "description": "Timber joinery inspection, finish buffing, and protective crating.",
+          "location": "Kadapa Craftsmanship Hub",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Shipped",
+          "label": "In Transit via White-Glove Carrier",
+          "description": "Dispatched towards destination PIN 400001.",
+          "location": "Transit Hub → Mumbai",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Out for Delivery",
+          "label": "Out for Delivery (OTP Required)",
+          "description": "White-glove crew en route. 6-digit Delivery OTP sent via Amazon SNS.",
+          "location": "Mumbai (400001)",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Delivered",
+          "label": "Delivered & OTP Verified",
+          "description": "Furniture delivered, placed in room, and verified with Delivery OTP.",
+          "location": "Mumbai (400001)",
+          "completed": false,
+          "timestamp": ""
+        }
+      ],
+      "snsNotifications": []
+    },
+    {
+      "orderId": "FF-ORD-MXOOK1OX-48E7",
+      "userId": "usr-51b06d53-1a7",
+      "items": [
+        {
+          "productId": "FF-103",
+          "sku": "FF-DIN-103",
+          "name": "Aurelia Solid Walnut Oval Dining Table",
+          "category": "Dining Tables",
+          "selectedColor": "Natural Walnut",
+          "quantity": 2,
+          "originalUnitPriceInr": 1892,
+          "unitPriceInr": 1892,
+          "lineTotalInr": 3784,
+          "imageUrl": "/src/assets/images/product_walnut_dining_1797336670475.jpg",
+          "svgVariant": "dining"
+        },
+        {
+          "productId": "FF-105",
+          "sku": "FF-BED-105",
+          "name": "Kyoto Low-Profile Teak Platform Bed",
+          "category": "Beds and Mattresses",
+          "selectedColor": "Warm Teak",
+          "quantity": 10,
+          "originalUnitPriceInr": 1512,
+          "unitPriceInr": 1512,
+          "lineTotalInr": 15120,
+          "imageUrl": "/src/assets/images/product_platform_bed_1797336668768.jpg",
+          "svgVariant": "bed"
+        }
+      ],
+      "originalSubtotalInr": 18904,
+      "discountInr": 0,
+      "subtotalInr": 18904,
+      "deliveryChargesInr": 0,
+      "taxesInr": 0,
+      "finalAmountInr": 18904,
+      "deliveryAddress": {
+        "fullName": "Afroz Banu Alamur",
+        "email": "banuafroz21977@gmail.com",
+        "phone": "9391619519",
+        "address": "D",
+        "city": "U",
+        "state": "J",
+        "postalCode": "89"
+      },
+      "deliveryPincode": "89",
+      "deliveryMethod": "standard",
+      "estimatedDeliveryStart": "2026-12-21",
+      "estimatedDeliveryEnd": "2026-12-23",
+      "estimatedDeliveryRange": "21 December 2026 – 23 December 2026",
+      "paymentMethod": "cod",
+      "paymentStatus": "Pending on Delivery",
+      "paymentReference": "COD-A5876E31",
+      "orderStatus": "Confirmed",
+      "orderDate": "2026-12-15T12:31:01.521Z",
+      "notificationDispatched": true,
+      "notificationChannel": "Order Confirmation Receipt Logged",
+      "trackingNumber": "FF-TRK-X-48E7",
+      "trackingTimeline": [
+        {
+          "status": "Confirmed",
+          "label": "Order Confirmed",
+          "description": "Order verified and confirmed at FurnishFusion Kadapa Studio.",
+          "location": "Y.V. Street, Kadapa 516001",
+          "completed": true,
+          "timestamp": "2026-12-15T12:31:01.521Z"
+        },
+        {
+          "status": "Processing",
+          "label": "Quality Inspection & Packing",
+          "description": "Timber joinery inspection, finish buffing, and protective crating.",
+          "location": "Kadapa Craftsmanship Hub",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Shipped",
+          "label": "In Transit via White-Glove Carrier",
+          "description": "Dispatched towards destination PIN 89.",
+          "location": "Transit Hub → U",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Out for Delivery",
+          "label": "Out for Delivery (OTP Required)",
+          "description": "White-glove crew en route. 6-digit Delivery OTP sent via Amazon SNS.",
+          "location": "U (89)",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Delivered",
+          "label": "Delivered & OTP Verified",
+          "description": "Furniture delivered, placed in room, and verified with Delivery OTP.",
+          "location": "U (89)",
+          "completed": false,
+          "timestamp": ""
+        }
+      ],
+      "snsNotifications": []
+    },
+    {
+      "orderId": "FF-ORD-MXOOCACS-EC97",
+      "userId": "usr-51b06d53-1a7",
+      "items": [
+        {
+          "productId": "FF-114",
+          "sku": "FF-BKS-114",
+          "name": "Archivist 5-Tier Open Oak Bookshelf",
+          "category": "Bookshelves",
+          "selectedColor": "Oak & Bronze",
+          "quantity": 2,
+          "originalUnitPriceInr": 810,
+          "unitPriceInr": 810,
+          "lineTotalInr": 1620,
+          "svgVariant": "bookshelf"
+        }
+      ],
+      "originalSubtotalInr": 1620,
+      "discountInr": 0,
+      "subtotalInr": 1620,
+      "deliveryChargesInr": 0,
+      "taxesInr": 0,
+      "finalAmountInr": 1620,
+      "deliveryAddress": {
+        "fullName": "Afroz Banu Alamur",
+        "email": "banuafroz21977@gmail.com",
+        "phone": "9391619519",
+        "address": "XYZ",
+        "city": "X",
+        "state": "Y",
+        "postalCode": "789"
+      },
+      "deliveryPincode": "789",
+      "deliveryMethod": "standard",
+      "estimatedDeliveryStart": "2026-12-21",
+      "estimatedDeliveryEnd": "2026-12-23",
+      "estimatedDeliveryRange": "21 December 2026 – 23 December 2026",
+      "paymentMethod": "cod",
+      "paymentStatus": "Pending on Delivery",
+      "paymentReference": "COD-5A97AD61",
+      "orderStatus": "Confirmed",
+      "orderDate": "2026-12-15T12:24:59.500Z",
+      "notificationDispatched": true,
+      "notificationChannel": "Order Confirmation Receipt Logged",
+      "trackingNumber": "FF-TRK-S-EC97",
+      "trackingTimeline": [
+        {
+          "status": "Confirmed",
+          "label": "Order Confirmed",
+          "description": "Order verified and confirmed at FurnishFusion Kadapa Studio.",
+          "location": "Y.V. Street, Kadapa 516001",
+          "completed": true,
+          "timestamp": "2026-12-15T12:24:59.500Z"
+        },
+        {
+          "status": "Processing",
+          "label": "Quality Inspection & Packing",
+          "description": "Timber joinery inspection, finish buffing, and protective crating.",
+          "location": "Kadapa Craftsmanship Hub",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Shipped",
+          "label": "In Transit via White-Glove Carrier",
+          "description": "Dispatched towards destination PIN 789.",
+          "location": "Transit Hub → X",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Out for Delivery",
+          "label": "Out for Delivery (OTP Required)",
+          "description": "White-glove crew en route. 6-digit Delivery OTP sent via Amazon SNS.",
+          "location": "X (789)",
+          "completed": false,
+          "timestamp": ""
+        },
+        {
+          "status": "Delivered",
+          "label": "Delivered & OTP Verified",
+          "description": "Furniture delivered, placed in room, and verified with Delivery OTP.",
+          "location": "X (789)",
+          "completed": false,
+          "timestamp": ""
+        }
+      ],
+      "snsNotifications": []
+    }
+  ],
+  "contacts": [],
+  "newsletterEmails": []
+}

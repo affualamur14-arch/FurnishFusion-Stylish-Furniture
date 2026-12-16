@@ -1,0 +1,6 @@
+{
+  "name": "FurnishFusion – Stylish Furniture Marketplace",
+  "description": "Transform Your Space, Elevate Your Living. A curated modern furniture marketplace featuring handcrafted living, dining, bedroom, and office pieces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
