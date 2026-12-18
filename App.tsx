@@ -1,103 +1,153 @@
-import React from 'react';
-import {X} from 'lucide-react';
-import {StoreProvider, useStore} from './context/StoreContext';
-import {Header} from './components/Header';
-import {Footer} from './components/Footer';
-import {CartDrawer} from './components/CartDrawer';
-import {HomePage} from './pages/HomePage';
-import {ShopPage} from './pages/ShopPage';
-import {ProductDetailPage} from './pages/ProductDetailPage';
-import {ReviewProductPage} from './pages/ReviewProductPage';
-import {LoginPage, RegisterPage} from './pages/AuthPages';
-import {CartPage} from './pages/CartPage';
-import {CheckoutPage} from './pages/CheckoutPage';
-import {OrdersPage} from './pages/OrdersPage';
-import {ProfilePage} from './pages/ProfilePage';
-import {AboutPage} from './pages/AboutPage';
-import {ContactPage} from './pages/ContactPage';
+import {useMemo, useState} from 'react';
+import database from './furnishfusion-db.json';
+import heroImage from './media_d6bb0600eabca5779ceb3bdcbfdf74e2.jpg';
+import productImage from './media_ebbab0a186c25e685c02bece4f61899f.jpg';
 
-function ToastRegion() {
-  const {toasts, dismissToast} = useStore();
-  if (toasts.length === 0) return null;
+type Product = {
+  productId: string;
+  name: string;
+  category: string;
+  description: string;
+  priceInr: number;
+  discountPercent: number;
+  rating: number;
+  featured?: boolean;
+};
 
-  return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full px-4 sm:px-0">
-      {toasts.map((t) => (
-        <div
-          key={t.id}
-          role="status"
-          className={`flex items-center justify-between gap-3 px-4 py-3 rounded-xl shadow-lg border text-sm ${
-            t.type === 'error'
-              ? 'bg-[#FDF2F2] border-[#E8BABA] text-[#8B3A3A]'
-              : t.type === 'success'
-                ? 'bg-[#1C1B19] border-[#33302D] text-white'
-                : 'bg-white border-[#E6DFD5] text-[#1C1B19]'
-          }`}
-        >
-          <span>{t.text}</span>
-          <button
-            type="button"
-            onClick={() => dismissToast(t.id)}
-            aria-label="Dismiss notification"
-            className="opacity-70 hover:opacity-100 cursor-pointer shrink-0"
-          >
-            <X className="w-4 h-4" />
-          </button>
-        </div>
-      ))}
-    </div>
-  );
-}
-
-function AppShell() {
-  const {route} = useStore();
-  const pathname = route.split('?')[0];
-
-  let page: React.ReactNode;
-  if (pathname === '/' || pathname === '') {
-    page = <HomePage />;
-  } else if (pathname === '/shop') {
-    page = <ShopPage />;
-  } else if (pathname.startsWith('/product/')) {
-    const productId = decodeURIComponent(pathname.replace('/product/', ''));
-    page = <ProductDetailPage productId={productId} />;
-  } else if (pathname === '/review') {
-    page = <ReviewProductPage />;
-  } else if (pathname === '/login') {
-    page = <LoginPage />;
-  } else if (pathname === '/register') {
-    page = <RegisterPage />;
-  } else if (pathname === '/cart') {
-    page = <CartPage />;
-  } else if (pathname === '/checkout') {
-    page = <CheckoutPage />;
-  } else if (pathname === '/orders') {
-    page = <OrdersPage />;
-  } else if (pathname === '/profile') {
-    page = <ProfilePage />;
-  } else if (pathname === '/about') {
-    page = <AboutPage />;
-  } else if (pathname === '/contact') {
-    page = <ContactPage />;
-  } else {
-    page = <HomePage />;
-  }
-
-  return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#1C1B19]">
-      <Header />
-      <main className="flex-1">{page}</main>
-      <Footer />
-      <CartDrawer />
-      <ToastRegion />
-    </div>
-  );
-}
+const products = database.products as Product[];
+const formatPrice = (price: number) =>
+  new Intl.NumberFormat('en-IN', {
+    style: 'currency',
+    currency: 'INR',
+    maximumFractionDigits: 0,
+  }).format(price);
 
 export default function App() {
+  const [category, setCategory] = useState('All');
+  const [cartCount, setCartCount] = useState(0);
+
+  const categories = useMemo(
+    () => ['All', ...Array.from(new Set(products.map((product) => product.category)))],
+    [],
+  );
+
+  const visibleProducts =
+    category === 'All'
+      ? products
+      : products.filter((product) => product.category === category);
+
   return (
-    <StoreProvider>
-      <AppShell />
-    </StoreProvider>
+    <div className="min-h-screen bg-[#FAF8F5] text-[#1C1B19]">
+      <header className="border-b border-[#E6DFD5] bg-white/90 backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+          <button
+            type="button"
+            className="font-display text-2xl font-semibold"
+            onClick={() => setCategory('All')}
+          >
+            FurnishFusion
+          </button>
+          <nav className="hidden items-center gap-7 text-sm md:flex" aria-label="Main navigation">
+            <button type="button" onClick={() => setCategory('All')}>Collection</button>
+            <button type="button" onClick={() => setCategory('Sofas and Couches')}>Living</button>
+            <button type="button" onClick={() => setCategory('Dining Tables')}>Dining</button>
+          </nav>
+          <button
+            type="button"
+            className="rounded-full border border-[#D8CDBD] px-4 py-2 text-sm"
+            aria-label={`${cartCount} items in cart`}
+          >
+            Cart ({cartCount})
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section className="mx-auto grid max-w-6xl gap-8 px-5 py-16 md:grid-cols-[1.1fr_0.9fr] md:items-center">
+          <div>
+            <p className="mb-4 text-sm uppercase tracking-[0.24em] text-[#8B5E3C]">Handcrafted interiors</p>
+            <h1 className="font-display max-w-xl text-5xl leading-[1.05] md:text-7xl">
+              Furniture made for considered living.
+            </h1>
+            <p className="mt-6 max-w-lg text-lg leading-8 text-[#686159]">
+              Discover enduring pieces in natural materials, designed for comfort and made to last.
+            </p>
+          </div>
+          <img
+            src={heroImage}
+            alt="Modern furnished living space"
+            className="h-[360px] w-full rounded-[2rem] object-cover shadow-xl"
+          />
+        </section>
+
+        <section className="mx-auto max-w-6xl px-5 pb-20">
+          <div className="mb-8 flex flex-wrap gap-2" aria-label="Filter products">
+            {categories.map((item) => (
+              <button
+                key={item}
+                type="button"
+                onClick={() => setCategory(item)}
+                className={`rounded-full border px-4 py-2 text-sm transition ${
+                  category === item
+                    ? 'border-[#1C1B19] bg-[#1C1B19] text-white'
+                    : 'border-[#D8CDBD] bg-white hover:border-[#8B5E3C]'
+                }`}
+              >
+                {item}
+              </button>
+            ))}
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {visibleProducts.map((product) => {
+              const discountedPrice =
+                product.priceInr * (1 - product.discountPercent / 100);
+              return (
+                <article
+                  key={product.productId}
+                  className="overflow-hidden rounded-2xl border border-[#E6DFD5] bg-white"
+                >
+                  <img
+                    src={productImage}
+                    alt={product.name}
+                    className="h-64 w-full object-cover"
+                  />
+                  <div className="p-5">
+                    <p className="text-xs uppercase tracking-[0.16em] text-[#8B5E3C]">
+                      {product.category}
+                    </p>
+                    <h2 className="mt-2 font-display text-xl">{product.name}</h2>
+                    <p className="mt-2 line-clamp-2 text-sm leading-6 text-[#686159]">
+                      {product.description}
+                    </p>
+                    <div className="mt-5 flex items-center justify-between gap-3">
+                      <div>
+                        <span className="font-semibold">{formatPrice(discountedPrice)}</span>
+                        {product.discountPercent > 0 && (
+                          <span className="ml-2 text-sm text-[#686159] line-through">
+                            {formatPrice(product.priceInr)}
+                          </span>
+                        )}
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => setCartCount((count) => count + 1)}
+                        className="rounded-full bg-[#1C1B19] px-4 py-2 text-sm text-white"
+                      >
+                        Add
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      </main>
+
+      <footer className="border-t border-[#E6DFD5] px-5 py-8 text-center text-sm text-[#686159]">
+        FurnishFusion — crafted for comfortable homes.
+      </footer>
+    </div>
   );
 }
