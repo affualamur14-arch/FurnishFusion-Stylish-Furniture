@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base:'/furnishfusion/',
+    base:'/FurnishFusion-stylish-Furniture/',
     plugins: [
       react(),
       tailwindcss(),
